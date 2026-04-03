@@ -1,0 +1,64 @@
+JONES LAW FIRM — ASSET ANALYSIS MEMO
+Client: Sarah Mitchell | Case No. JLF-2025-0114
+Prepared by: Grant Bursek
+Date: February 18, 2025
+Subject: Marital Estate Valuation & Division Strategy
+
+TOTAL ESTIMATED MARITAL ESTATE
+
+Real Property
+- Marital home (1102 Columbine St): $680,000 FMV / $310,000 mortgage = $370,000 equity
+- Breckenridge cabin: $420,000 FMV / $0 mortgage = $420,000 equity
+  NOTE: Cabin was purchased in 2017 using joint funds ($85,000 down payment 
+  from joint savings). Derek claims cabin was purchased with inheritance money 
+  but has produced no documentation. We dispute this characterization.
+Total Real Property Equity: $790,000
+
+Retirement Accounts
+- Derek 401k (Fidelity): $210,000
+  NOTE: Records subpoenaed. Discovered $22,000 withdrawal in November 2024, 
+  one month after separation. Derek claims used for "living expenses." 
+  We are arguing this was dissipation of marital asset.
+- Sarah 403b (Vanguard): $98,000
+Total Retirement: $308,000 (before dissipation argument)
+
+Liquid Assets
+- Joint checking: $24,000
+- Joint savings: $61,000
+Total Liquid: $85,000
+
+Vehicles
+- 2021 Toyota Highlander: $32,000
+- 2019 Ford F-150: $28,000
+Total Vehicles: $60,000
+
+TOTAL MARITAL ESTATE: ~$1,243,000
+
+DEBTS
+- Mortgage: $310,000 (already netted above)
+- Chase credit card: $8,400
+- Derek personal loan $15,000 — DISPUTED (Derek claims pre-marital, 
+  no documentation provided, treating as marital until proven otherwise)
+Total Disputed Debts: $23,400
+
+DIVISION STRATEGY
+Colorado is an equitable distribution state — not necessarily 50/50.
+
+Arguing factors in Sarah's favor:
+1. Sarah is primary caregiver, taking on greater child-rearing burden post-divorce
+2. Sarah's income ($87k) significantly lower than Derek's ($124k)
+3. Derek's affair and alleged dissipation of $22k support economic fault argument
+4. Sarah needs marital home for children's school stability
+
+Proposed settlement position:
+- Sarah receives: marital home (buys out Derek's equity over 5 years), 
+  Highlander, 60% of liquid assets, 50% of retirement via QDRO
+- Derek receives: Breckenridge cabin, F-150, 40% liquid, 50% retirement
+- Child support: calculated per Colorado guidelines ~$1,450/month from Derek to Sarah
+- Maintenance: requesting 4 years at $2,200/month given length of marriage 
+  and income disparity
+
+OPEN ISSUES
+1. Breckenridge cabin inheritance claim — needs documentation from Derek by March 1
+2. 401k dissipation — $22,000 withdrawal, filing motion to address
+3. Derek's income verification — request last 3 years tax returns + recent pay stubs
